@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+models/
+results/
+.rasa/
+.pytest_cache/
+.DS_Store
+report_screenshots/
